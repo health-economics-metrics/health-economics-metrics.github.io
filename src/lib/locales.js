@@ -147,6 +147,8 @@ export const LOCALE_LABELS = {
 	'tl-001': 'Tagalog',
 	'wuu-cn': '吴语 - 中国大陆',
 	'wuu-001': '吴语',
+	'yue-hk': '粵語 - 香港',
+	'yue-001': '粵語',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
