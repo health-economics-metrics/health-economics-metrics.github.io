@@ -135,6 +135,8 @@ export const LOCALE_LABELS = {
 	'pcm-001': 'Naijá',
 	'ro-ro': 'Română - România',
 	'ro-001': 'Română',
+	'sk-sk': 'Slovenčina - Slovensko',
+	'sk-001': 'Slovenčina',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
