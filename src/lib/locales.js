@@ -137,6 +137,8 @@ export const LOCALE_LABELS = {
 	'ro-001': 'Română',
 	'sk-sk': 'Slovenčina - Slovensko',
 	'sk-001': 'Slovenčina',
+	'sl-si': 'Slovenščina - Slovenija',
+	'sl-001': 'Slovenščina',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
