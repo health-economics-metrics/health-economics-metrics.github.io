@@ -130,6 +130,7 @@ export const LOCALE_LABELS = {
 	'lv-001': 'latviešu',
 	'mt-mt': 'Malti - Malta',
 	'mt-001': 'Malti',
+	'pa-001': 'ਪੰਜਾਬੀ',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
