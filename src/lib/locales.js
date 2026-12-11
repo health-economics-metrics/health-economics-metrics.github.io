@@ -141,6 +141,8 @@ export const LOCALE_LABELS = {
 	'sl-001': 'Slovenščina',
 	'ta-in': 'தமிழ் - இந்தியா',
 	'ta-001': 'தமிழ்',
+	'te-in': 'తెలుగు - భారతదేశం',
+	'te-001': 'తెలుగు',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
