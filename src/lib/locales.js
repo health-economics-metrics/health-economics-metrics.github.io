@@ -13,6 +13,7 @@ export const LOCALE_LABELS = {
 	'eu-001': 'Euskara',
 	'eu-es': 'Euskara - Espainia',
 	'fa-001': 'فارسی',
+	'fa-ir': 'فارسی - ایران',
 	'ga-001': 'Gaeilge',
 	'ga-ie': 'Gaeilge - Éire',
 	'gd-001': 'Gàidhlig',
