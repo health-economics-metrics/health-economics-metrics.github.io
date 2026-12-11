@@ -124,6 +124,8 @@ export const LOCALE_LABELS = {
 	'tr-001': 'Türkçe',
 	'tr-tr': 'Türkçe - Türkiye',
 	'sw-001': 'Kiswahili',
+	'bho-in': 'भोजपुरी - भारत',
+	'bho-001': 'भोजपुरी',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
