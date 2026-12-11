@@ -126,6 +126,8 @@ export const LOCALE_LABELS = {
 	'sw-001': 'Kiswahili',
 	'bho-in': 'भोजपुरी - भारत',
 	'bho-001': 'भोजपुरी',
+	'lv-lv': 'latviešu - Latvija',
+	'lv-001': 'latviešu',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
