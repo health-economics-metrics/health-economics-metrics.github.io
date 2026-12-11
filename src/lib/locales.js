@@ -41,6 +41,7 @@ export const LOCALE_LABELS = {
 	'lt-001': 'Lietuvių',
 	'lt-lt': 'Lietuvių - Lietuva',
 	'mr-001': 'मराठी',
+	'mr-in': 'मराठी - भारत',
 	'ms-001': 'Bahasa Melayu',
 	'bg-001': 'Български',
 	'bg-bg': 'Български - България',
