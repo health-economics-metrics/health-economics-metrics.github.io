@@ -133,6 +133,8 @@ export const LOCALE_LABELS = {
 	'pa-001': 'ਪੰਜਾਬੀ',
 	'pcm-ng': 'Naijá - Naijiria',
 	'pcm-001': 'Naijá',
+	'ro-ro': 'Română - România',
+	'ro-001': 'Română',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
