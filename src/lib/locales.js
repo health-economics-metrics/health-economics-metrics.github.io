@@ -131,7 +131,7 @@ export const LOCALE_LABELS = {
 	'mt-mt': 'Malti - Malta',
 	'mt-001': 'Malti',
 	'pa-001': 'ਪੰਜਾਬੀ',
-	'pcm-ng': 'Naijá (Naijiria)',
+	'pcm-ng': 'Naijá - Naijiria',
 	'pcm-001': 'Naijá',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
