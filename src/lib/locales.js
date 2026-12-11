@@ -143,6 +143,8 @@ export const LOCALE_LABELS = {
 	'ta-001': 'தமிழ்',
 	'te-in': 'తెలుగు - భారతదేశం',
 	'te-001': 'తెలుగు',
+	'tl-ph': 'Tagalog - Pilipinas',
+	'tl-001': 'Tagalog',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
