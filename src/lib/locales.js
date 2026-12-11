@@ -128,6 +128,8 @@ export const LOCALE_LABELS = {
 	'bho-001': 'भोजपुरी',
 	'lv-lv': 'latviešu - Latvija',
 	'lv-001': 'latviešu',
+	'mt-mt': 'Malti - Malta',
+	'mt-001': 'Malti',
 	'sw-tz': 'Kiswahili - Tanzania'
 };
 
