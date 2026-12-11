@@ -19,6 +19,7 @@ export const LOCALE_LABELS = {
 	'gd-001': 'Gàidhlig',
 	'gd-gb': 'Gàidhlig - Rìoghachd Aonaichte',
 	'gu-001': 'ગુજરાતી',
+	'gu-in': 'ગુજરાતી - ભારત',
 	'ha-001': 'Hausa',
 	'he-001': 'עברית',
 	'hr-001': 'Hrvatski',
