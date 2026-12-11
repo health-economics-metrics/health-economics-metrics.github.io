@@ -4,7 +4,8 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { Footer, Header, SkipLink } from '@lilydesignsystem/svelte-headless';
-	import PickerBar from '@lilydesignsystem/svelte-picker-bar';
+	import PickerBar, { DEFAULT_THEMES } from '@lilydesignsystem/svelte-picker-bar';
+	import { browser } from '$app/env';
 	import { DEFAULT_LOCALE, localeLabel, matchLocale } from '#lib/locales.js';
 	import { ui } from '#lib/i18n.js';
 
@@ -28,7 +29,15 @@
 	// alongside an aria-selected marker nothing in this compact dropdown
 	// surfaces anyway. Outside a locale (the root picker, /about/) there's
 	// no current locale to omit.
-	const pickerLocales = $derived(locale ? locales.filter((code) => code !== locale) : locales);
+	//
+	// Both option lists (languages here, themes below) are left empty while
+	// prerendering: written into every page they pushed the site past GitHub
+	// Pages' 1 GB limit. Gated on `browser`, not on mount, because the pickers
+	// read their list as they start, to restore the reader's saved choice.
+	const pickerLocales = $derived(
+		!browser ? [] : locale ? locales.filter((code) => code !== locale) : locales
+	);
+	const pickerThemes = browser ? DEFAULT_THEMES : [];
 
 	// Contents/Topics/Search only make sense once a locale is chosen; outside
 	// a locale (the root picker, /about/) the nav only offers Home and About.
@@ -209,6 +218,7 @@
 			}}
 			searchProps={{ placeholder: t.searchPlaceholder }}
 			themesUrl={resolve('assets/themes/')}
+			themes={pickerThemes}
 			themeProps={{
 				defaultValue: 'light',
 				detectFromSystem: true,
