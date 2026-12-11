@@ -33,7 +33,7 @@ CLDR `-001` code for "World":
 - `vi-001` (no regional variant yet)
 - `id-001`, `id-id`
 - `pt-001`, `pt-pt`, `pt-br`
-- `et-001` (no regional variant yet)
+- `et-001`, `et-ee`
 - `th-001` (no regional variant yet)
 
 The site never hardcodes this list — `content.js`'s `locales()` discovers it

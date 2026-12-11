@@ -73,7 +73,6 @@ export const LOCALE_LABELS = {
 	'no-001': 'Norsk',
 	'no-no': 'Norsk - Norge',
 	'et-001': 'Eesti',
-	'et-et': 'Eesti - Eesti',
 	'pl-001': 'Polski',
 	'pl-pl': 'Polski - Polska',
 	'es-es': 'Español - España',

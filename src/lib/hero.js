@@ -93,8 +93,8 @@ export const HERO = {
   "tagline": "Tervisemajanduse matemaatika, näited ja arutlused.",
   "translations": "Tõlked: "
  },
- "et-et": {
-  "tagline": "Tervisemajanduse matemaatika, näited ja arutlused tarkvarainseneridele.",
+ "et-ee": {
+  "tagline": "Tervisemajanduse matemaatika, näited ja arutlused.",
   "translations": "Tõlked: "
  },
  "fi-001": {
@@ -320,7 +320,7 @@ export const ENDONYMS = {
  "es-es": "Español (España)",
  "es-mx": "Español (México)",
  "et-001": "Eesti",
- "et-et": "Eesti (Eesti)",
+ "et-ee": "Eesti (Eesti)",
  "fi-001": "Suomi",
  "fi-fi": "Suomi (Suomi)",
  "fr-001": "Français",

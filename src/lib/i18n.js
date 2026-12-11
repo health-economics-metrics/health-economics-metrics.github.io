@@ -1549,7 +1549,6 @@ const TRANSLATIONS = {
 	'es-001': es,
 	'es-mx': es,
 	'et-001': et,
-	'et-et': et,
 	'it-it': it,
 	'it-001': it,
 	'fr-fr': fr,
