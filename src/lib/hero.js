@@ -292,6 +292,286 @@ export const HERO = {
  "zh-tw": {
   "tagline": "衛生經濟學數學、案例與推理。",
   "translations": "翻譯： "
+ },
+ "bg-001": {
+  "tagline": "Математика, примери и разсъждения от здравната икономика.",
+  "translations": "Преводи: "
+ },
+ "bg-bg": {
+  "tagline": "Математика, примери и разсъждения от здравната икономика.",
+  "translations": "Преводи: "
+ },
+ "bho-001": {
+  "tagline": "स्वास्थ्य अर्थशास्त्र के गणित, उदाहरण आ तर्क।",
+  "translations": "अनुवाद: "
+ },
+ "bho-in": {
+  "tagline": "स्वास्थ्य अर्थशास्त्र के गणित, उदाहरण आ तर्क।",
+  "translations": "अनुवाद: "
+ },
+ "cs-001": {
+  "tagline": "Matematika, příklady a úvahy zdravotnické ekonomiky.",
+  "translations": "Překlady: "
+ },
+ "cs-cz": {
+  "tagline": "Matematika, příklady a úvahy zdravotnické ekonomiky.",
+  "translations": "Překlady: "
+ },
+ "el-001": {
+  "tagline": "Μαθηματικά, παραδείγματα και συλλογισμοί των οικονομικών της υγείας.",
+  "translations": "Μεταφράσεις: "
+ },
+ "el-cy": {
+  "tagline": "Μαθηματικά, παραδείγματα και συλλογισμοί των οικονομικών της υγείας.",
+  "translations": "Μεταφράσεις: "
+ },
+ "el-gr": {
+  "tagline": "Μαθηματικά, παραδείγματα και συλλογισμοί των οικονομικών της υγείας.",
+  "translations": "Μεταφράσεις: "
+ },
+ "eu-001": {
+  "tagline": "Osasun-ekonomiaren matematika, adibideak eta arrazoibideak.",
+  "translations": "Itzulpenak: "
+ },
+ "eu-es": {
+  "tagline": "Osasun-ekonomiaren matematika, adibideak eta arrazoibideak.",
+  "translations": "Itzulpenak: "
+ },
+ "fa-001": {
+  "tagline": "ریاضیات، مثال‌ها و استدلال اقتصاد سلامت.",
+  "translations": "ترجمه‌ها: "
+ },
+ "fa-ir": {
+  "tagline": "ریاضیات، مثال‌ها و استدلال اقتصاد سلامت.",
+  "translations": "ترجمه‌ها: "
+ },
+ "fr-be": {
+  "tagline": "Mathématiques, exemples et raisonnement de l'économie de la santé.",
+  "translations": "Traductions: "
+ },
+ "fr-lu": {
+  "tagline": "Mathématiques, exemples et raisonnement de l'économie de la santé.",
+  "translations": "Traductions: "
+ },
+ "ga-001": {
+  "tagline": "Matamaitic, samplaí agus réasúnaíocht na heacnamaíochta sláinte.",
+  "translations": "Aistriúcháin: "
+ },
+ "ga-ie": {
+  "tagline": "Matamaitic, samplaí agus réasúnaíocht na heacnamaíochta sláinte.",
+  "translations": "Aistriúcháin: "
+ },
+ "gd-001": {
+  "tagline": "Matamataig, eisimpleirean agus reusanachadh eaconamas na slàinte.",
+  "translations": "Eadar-theangachaidhean: "
+ },
+ "gd-gb": {
+  "tagline": "Matamataig, eisimpleirean agus reusanachadh eaconamas na slàinte.",
+  "translations": "Eadar-theangachaidhean: "
+ },
+ "gu-001": {
+  "tagline": "આરોગ્ય અર્થશાસ્ત્રનું ગણિત, ઉદાહરણો અને તર્ક.",
+  "translations": "અનુવાદો: "
+ },
+ "gu-in": {
+  "tagline": "આરોગ્ય અર્થશાસ્ત્રનું ગણિત, ઉદાહરણો અને તર્ક.",
+  "translations": "અનુવાદો: "
+ },
+ "ha-001": {
+  "tagline": "Lissafi, misalai da hujjojin tattalin arzikin lafiya.",
+  "translations": "Fassarori: "
+ },
+ "ha-ng": {
+  "tagline": "Lissafi, misalai da hujjojin tattalin arzikin lafiya.",
+  "translations": "Fassarori: "
+ },
+ "he-001": {
+  "tagline": "מתמטיקה, דוגמאות ונימוקים בכלכלת הבריאות.",
+  "translations": "תרגומים: "
+ },
+ "hr-001": {
+  "tagline": "Matematika, primjeri i rasuđivanje u ekonomici zdravstva.",
+  "translations": "Prijevodi: "
+ },
+ "hr-hr": {
+  "tagline": "Matematika, primjeri i rasuđivanje u ekonomici zdravstva.",
+  "translations": "Prijevodi: "
+ },
+ "hu-001": {
+  "tagline": "Egészség-gazdaságtani matematika, példák és érvelés.",
+  "translations": "Fordítások: "
+ },
+ "hu-hu": {
+  "tagline": "Egészség-gazdaságtani matematika, példák és érvelés.",
+  "translations": "Fordítások: "
+ },
+ "jv-001": {
+  "tagline": "Matématika, conto, lan nalar ékonomi kaséhatan.",
+  "translations": "Terjemahan: "
+ },
+ "km-001": {
+  "tagline": "គណិតវិទ្យា ឧទាហរណ៍ និងការវែកញែកផ្នែកសេដ្ឋកិច្ចសុខាភិបាល។",
+  "translations": "ការបកប្រែ៖ "
+ },
+ "km-kh": {
+  "tagline": "គណិតវិទ្យា ឧទាហរណ៍ និងការវែកញែកផ្នែកសេដ្ឋកិច្ចសុខាភិបាល។",
+  "translations": "ការបកប្រែ៖ "
+ },
+ "kn-001": {
+  "tagline": "ಆರೋಗ್ಯ ಅರ್ಥಶಾಸ್ತ್ರದ ಗಣಿತ, ಉದಾಹರಣೆಗಳು ಮತ್ತು ತರ್ಕ.",
+  "translations": "ಅನುವಾದಗಳು: "
+ },
+ "kn-in": {
+  "tagline": "ಆರೋಗ್ಯ ಅರ್ಥಶಾಸ್ತ್ರದ ಗಣಿತ, ಉದಾಹರಣೆಗಳು ಮತ್ತು ತರ್ಕ.",
+  "translations": "ಅನುವಾದಗಳು: "
+ },
+ "kw-001": {
+  "tagline": "Awgrym, ensamplow ha resons erbysieth an yeghes.",
+  "translations": "Treylyansow: "
+ },
+ "kw-gb": {
+  "tagline": "Awgrym, ensamplow ha resons erbysieth an yeghes.",
+  "translations": "Treylyansow: "
+ },
+ "lb-001": {
+  "tagline": "Mathematik, Beispiller an Iwwerleeungen aus der Gesondheetsekonomie.",
+  "translations": "Iwwersetzungen: "
+ },
+ "lb-lu": {
+  "tagline": "Mathematik, Beispiller an Iwwerleeungen aus der Gesondheetsekonomie.",
+  "translations": "Iwwersetzungen: "
+ },
+ "lo-001": {
+  "tagline": "ຄະນິດສາດ, ຕົວຢ່າງ ແລະ ເຫດຜົນທາງເສດຖະສາດສຸຂະພາບ.",
+  "translations": "ການແປ: "
+ },
+ "lo-la": {
+  "tagline": "ຄະນິດສາດ, ຕົວຢ່າງ ແລະ ເຫດຜົນທາງເສດຖະສາດສຸຂະພາບ.",
+  "translations": "ການແປ: "
+ },
+ "lt-001": {
+  "tagline": "Sveikatos ekonomikos matematika, pavyzdžiai ir samprotavimai.",
+  "translations": "Vertimai: "
+ },
+ "lt-lt": {
+  "tagline": "Sveikatos ekonomikos matematika, pavyzdžiai ir samprotavimai.",
+  "translations": "Vertimai: "
+ },
+ "lv-001": {
+  "tagline": "Veselības ekonomikas matemātika, piemēri un spriedumi.",
+  "translations": "Tulkojumi: "
+ },
+ "lv-lv": {
+  "tagline": "Veselības ekonomikas matemātika, piemēri un spriedumi.",
+  "translations": "Tulkojumi: "
+ },
+ "mr-001": {
+  "tagline": "आरोग्य अर्थशास्त्राचे गणित, उदाहरणे आणि तर्क.",
+  "translations": "भाषांतरे: "
+ },
+ "mr-in": {
+  "tagline": "आरोग्य अर्थशास्त्राचे गणित, उदाहरणे आणि तर्क.",
+  "translations": "भाषांतरे: "
+ },
+ "ms-001": {
+  "tagline": "Matematik, contoh dan penaakulan ekonomi kesihatan.",
+  "translations": "Terjemahan: "
+ },
+ "mt-001": {
+  "tagline": "Il-matematika, l-eżempji u r-raġunament tal-ekonomija tas-saħħa.",
+  "translations": "Traduzzjonijiet: "
+ },
+ "mt-mt": {
+  "tagline": "Il-matematika, l-eżempji u r-raġunament tal-ekonomija tas-saħħa.",
+  "translations": "Traduzzjonijiet: "
+ },
+ "nb-001": {
+  "tagline": "Matematikk, eksempler og resonnementer i helseøkonomi.",
+  "translations": "Oversettelser: "
+ },
+ "nb-no": {
+  "tagline": "Matematikk, eksempler og resonnementer i helseøkonomi.",
+  "translations": "Oversettelser: "
+ },
+ "nl-be": {
+  "tagline": "Wiskunde, voorbeelden en redeneringen uit de gezondheidseconomie.",
+  "translations": "Vertalingen: "
+ },
+ "pa-001": {
+  "tagline": "ਸਿਹਤ ਅਰਥ-ਸ਼ਾਸਤਰ ਦਾ ਗਣਿਤ, ਉਦਾਹਰਨਾਂ ਅਤੇ ਤਰਕ।",
+  "translations": "ਅਨੁਵਾਦ: "
+ },
+ "pcm-001": {
+  "tagline": "Health economics maths, example dem, and reasoning.",
+  "translations": "Translations: "
+ },
+ "pcm-ng": {
+  "tagline": "Health economics maths, example dem, and reasoning.",
+  "translations": "Translations: "
+ },
+ "ro-001": {
+  "tagline": "Matematica, exemplele și raționamentele economiei sănătății.",
+  "translations": "Traduceri: "
+ },
+ "ro-ro": {
+  "tagline": "Matematica, exemplele și raționamentele economiei sănătății.",
+  "translations": "Traduceri: "
+ },
+ "sk-001": {
+  "tagline": "Matematika, príklady a úvahy zdravotníckej ekonomiky.",
+  "translations": "Preklady: "
+ },
+ "sk-sk": {
+  "tagline": "Matematika, príklady a úvahy zdravotníckej ekonomiky.",
+  "translations": "Preklady: "
+ },
+ "sl-001": {
+  "tagline": "Matematika, primeri in sklepanje v zdravstveni ekonomiki.",
+  "translations": "Prevodi: "
+ },
+ "sl-si": {
+  "tagline": "Matematika, primeri in sklepanje v zdravstveni ekonomiki.",
+  "translations": "Prevodi: "
+ },
+ "ta-001": {
+  "tagline": "சுகாதாரப் பொருளாதாரத்தின் கணிதம், எடுத்துக்காட்டுகள் மற்றும் பகுத்தறிவு.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "ta-in": {
+  "tagline": "சுகாதாரப் பொருளாதாரத்தின் கணிதம், எடுத்துக்காட்டுகள் மற்றும் பகுத்தறிவு.",
+  "translations": "மொழிபெயர்ப்புகள்: "
+ },
+ "te-001": {
+  "tagline": "ఆరోగ్య ఆర్థికశాస్త్ర గణితం, ఉదాహరణలు మరియు తర్కం.",
+  "translations": "అనువాదాలు: "
+ },
+ "te-in": {
+  "tagline": "ఆరోగ్య ఆర్థికశాస్త్ర గణితం, ఉదాహరణలు మరియు తర్కం.",
+  "translations": "అనువాదాలు: "
+ },
+ "tl-001": {
+  "tagline": "Matematika, mga halimbawa, at pangangatwiran sa ekonomiks ng kalusugan.",
+  "translations": "Mga salin: "
+ },
+ "tl-ph": {
+  "tagline": "Matematika, mga halimbawa, at pangangatwiran sa ekonomiks ng kalusugan.",
+  "translations": "Mga salin: "
+ },
+ "wuu-001": {
+  "tagline": "卫生经济学个数学、例子搭推理。",
+  "translations": "翻译："
+ },
+ "wuu-cn": {
+  "tagline": "卫生经济学个数学、例子搭推理。",
+  "translations": "翻译："
+ },
+ "yue-001": {
+  "tagline": "衞生經濟學嘅數學、例子同推理。",
+  "translations": "翻譯："
+ },
+ "yue-hk": {
+  "tagline": "衞生經濟學嘅數學、例子同推理。",
+  "translations": "翻譯："
  }
 };
 
