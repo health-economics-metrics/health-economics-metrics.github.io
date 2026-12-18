@@ -37,7 +37,17 @@
 	const pickerLocales = $derived(
 		!browser ? [] : locale ? locales.filter((code) => code !== locale) : locales
 	);
-	const pickerThemes = browser ? DEFAULT_THEMES : [];
+	//
+	// Lily lists its default themes in one alphabetical run; this site's spec
+	// puts the UK and US ones last, so reorder here and turn off the picker's
+	// own sort (`sortThemes` below).
+	const isUkOrUsTheme = (slug) => /^united-(kingdom|states)-/.test(slug);
+	const pickerThemes = browser
+		? [
+				...DEFAULT_THEMES.filter((slug) => !isUkOrUsTheme(slug)),
+				...DEFAULT_THEMES.filter(isUkOrUsTheme)
+			]
+		: [];
 
 	// Contents/Topics/Search only make sense once a locale is chosen; outside
 	// a locale (the root picker, /about/) the nav only offers Home and About.
@@ -222,6 +232,7 @@
 			themeProps={{
 				defaultValue: 'light',
 				detectFromSystem: true,
+				sortThemes: false,
 				storageKey: 'health-economics-metrics.theme'
 			}}
 			locales={pickerLocales}
